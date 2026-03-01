@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans SC", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Noto Sans SC", sans-serif;
+}
+
+:root {
+  --primary: #1152d4;
+  --primary-light: #eef4ff;
+  --background-light: #f6f6f8;
+}
+
+body {
+  @apply bg-[#f6f6f8] text-slate-900 antialiased;
+}

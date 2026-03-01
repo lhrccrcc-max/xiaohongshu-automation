@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.log
+recordings/
+ui.xml
+xhs_ui.xml
+xhs_screenshot.png
